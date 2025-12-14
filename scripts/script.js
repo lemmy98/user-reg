@@ -6,6 +6,7 @@ function registerUser() {
 
   while (validateFullName(fullName) === false) {
     fullName = prompt("Full Name must contain at least two words.");
+    if (fullName == null) return;
   }
 
   if (fullName == null) return;
@@ -14,6 +15,7 @@ function registerUser() {
 
   while (validateEmail(email) === false) {
     email = prompt("Invalid email format. Please Enter Valid Email ");
+    if (email == null) return;
   }
 
   if (email == null) return;
@@ -24,6 +26,7 @@ function registerUser() {
     password = prompt(
       "Password must be at least 8 characters long and include an uppercase letter, a number, and a special character."
     );
+    if (password == null) return;
   }
 
   if (password == null) return;
@@ -33,6 +36,7 @@ function registerUser() {
   while (confirmPassword !== password) {
     alert("Password Does Not Match");
     confirmPassword = prompt("Password Incorrect, Confirm Password? Again");
+    if (confirmPassword == null) return;
   }
 
   if (confirmPassword == null) return;
@@ -41,6 +45,7 @@ function registerUser() {
 
   while (validateAge(age) === false) {
     age = prompt("Age must be Number and 18 or older.");
+    if (age == null) return;
   }
 
   if (age == null) return;
